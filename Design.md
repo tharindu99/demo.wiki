@@ -1,4 +1,4 @@
-# Design decisions
+### Design decisions
 
 * Microservice architecture (Spring boot backend and Angular frontend) 
 * Services breakdown
